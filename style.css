@@ -1,0 +1,807 @@
+
+  *{
+    margin: 0;
+  padding: 0;
+  }
+p,ul,li{
+  display:inline-block;
+  
+}
+ul{ 
+  color: gold;
+  margin-left: 710px;
+position: relative;
+top:-12px;
+}
+li{
+  padding: 6px;
+
+
+}
+ 
+.laksh{
+
+  background-color: rgb(83, 0, 0);
+  padding: 5px;
+}
+
+.lak{
+  
+  background-color: rgb(83, 0, 0);
+
+}
+p{
+  color:lavenderblush;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  margin-left: 16px;
+  font-size:18px;
+  position: relative;
+  top:15px;
+}
+.laks{
+  width: 100%;
+  height:3px;
+  background-color: gold;
+  
+}
+li:hover{
+background-color: gold;
+color: black;
+border-radius: 5px ;
+padding: 10px;
+border: solid 1px ;
+}
+.muthu,h1,h2,h3{
+  display: inline-block;
+  position: relative;
+  text-align: center;
+  top:-35px;
+}
+.vel{
+  width:100%;
+  height:250px;
+background-color: rgb(135, 8, 8);
+
+  
+}
+
+.velu{
+  margin-top:10px;
+}
+.muthu{
+  color: white;
+}
+.lakk{
+position: relative;
+top: -210px;
+left: 354px;
+padding: 14px;
+background-color:gold ;
+border-radius: 5px;
+color: rgb(81, 4, 4);
+}
+.je{
+  position: relative;
+  top: -210px;
+  left:333px;
+  background-color: white ;
+  padding: 8px;
+  border: 3px rgb(134, 6, 6) solid;
+  color: rgb(81, 4, 4);
+  border-radius: 6px;
+  padding-left: 20px;
+  font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  font-size: 20PX;
+}
+
+
+
+        .date-bar {
+            /* background: linear-gradient(90deg, #f2c94c, #f2994a); */
+            padding: 12px 24px;
+            margin-left: -8px;
+            margin-top: 50px;position: relative;
+            display: flex;
+              top: -270px;
+  left:380px;
+            justify-content: center;
+        }
+
+        .date-box {
+            background:rgb(155, 155, 0);
+            color: black;
+            padding: 10px 22px;
+            border-radius: 10px;
+            display: flex;
+            gap: 16px;
+            /* align-items: center; */
+            box-shadow: 0 4px 10px rgba(0, 0, 0, .2);
+        }
+
+        .time {
+            color: #00ff66;
+            font-weight: 700;
+        }
+        .sakthi,a{
+          padding: 8px;
+          width: 100%;
+          height: 40px;
+          background-color: gold;
+         
+          color: rgb(104, 5, 5);
+          /* font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+         font:bolder; */
+         
+        }
+        sakthi:hovor{
+          background-color: rgb(96, 2, 2);
+          color:rgb(241, 205, 5);
+          
+        }
+        .the{
+          margin-left:-120px;
+          height: 40px;
+          padding: 5px;
+        }
+        .sakthi{
+        
+          border: black 1px solid;
+        }
+
+        ol{
+        
+          width:100%;
+          height:20px;
+          background-color: rgb(231,76,115);
+        }
+         .mu{
+          width: 100%;
+         } 
+        .macmilan{
+          width: 450px;
+          height: 470px;
+          border-radius: 70%;
+          margin-left: 10px;
+          margin-top: 3px;
+        }
+        .mama{
+          
+        
+          margin-left: 500px;
+        width: 800px;
+        height: 250px;
+        top:-400px;
+        color: black;
+        font: bolder;
+        font-size: 20px;
+        
+        
+        }
+        
+        .vs{
+          color: rgb(4, 131, 4);
+          top: -430px;
+          font-size: 30px;
+          margin-left: 200px;
+        }
+        /* .ram{
+          color:black;
+  font-size: 20px;
+  font-weight: bolder;
+        margin-bottom: -150px;
+          margin-left: -320px;
+        } */
+         .ram{
+          color: black;
+  font-size: 28px;
+        top: 30px;
+          margin-left: -350px;
+          font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+        .ramar{
+          color: rgb(142, 16, 16);
+          top: 80px;
+          margin-left: -170px;
+          font-size: 25px;
+          font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+                }
+        .pon{
+          color: rgb(117, 9, 9);
+          margin-left: 500px;
+          top:-190px;
+        }
+        .manan{
+          width: 100%;
+          top: -40px;
+          height: 60px;
+          background-color: rgb(117, 11, 11);
+          margin-top: -260px;
+        }
+        .surya{
+          width: 100%;
+          height: 4px;
+          background-color: gold;
+        }
+        .jeri{
+          width: 4px;
+          height: 90px;
+          background-color: gold;
+          margin-left: 120px;
+        }
+        .academic {
+     /* gray background like image */
+  padding: 20px;
+  display: inline-block;
+  margin-left: 120px;
+position: relative;
+top:-110px;
+}
+
+.year {
+  font-size: 32px;
+  font-weight: 800;
+  color: #4b0000;             /* dark maroon */
+  letter-spacing: 1px;
+}
+
+.sup {
+  font-size: 60%;
+  vertical-align: super;
+}
+
+.session {
+  margin-top: 8px;
+  font-size: 28px;
+  font-style: italic;
+  font-weight: 700;
+  color: #000;
+}
+.notice{
+  
+  margin-left: 470px;
+  margin-top:-90px;
+  color: rgb(95, 11, 11);
+  font-size: 40px;
+  font-family:Arial, Helvetica, sans-serif;
+}
+.melo{
+  width: 70px;
+  height: 3px;
+  background-color: #4b0000;
+  margin-left: 504px;
+}
+.meow{
+  width: 300px;
+  height: 350px;
+  margin-left: 45px;
+}
+.done{
+  color:white;
+  position: relative;
+  background-color: rgb(100, 11, 11);
+  width: 298px;
+  height: 120px;
+  border-radius: 8px;
+  margin-top: -29px;
+  margin-left: 45px;
+  border: solid 1px black;
+}
+.lorem{
+  margin-left: 20px;
+}
+.fine{
+  margin-left: 350px;
+  
+margin-top: -447px;
+}
+.fin{
+  margin-left: 680px;
+  margin-top: -447px;
+}
+.fi{
+  margin-left: 1006px;
+  margin-top: -447px;
+}
+.line{
+  width: 100%;
+  height: 50px;
+  color: white;
+}
+.your{
+  width: 100%;
+height: 500px;
+background-color: rgb(124, 10, 10);
+
+
+}
+.you{
+  border: gold solid 1px;
+  margin-top:-420px ;
+  margin-left: 565px;
+  width: 200px;
+  height: 25px; text-align: center;
+  background-color: gold;
+  /* bottom: 10px; */
+  border-radius: 3px;
+}
+.ne{
+  width: 19px;
+  /* margin-top: -30px; */
+  /* bottom: 10px; */
+
+height: 18px;
+text-align: center;
+}
+.ano{
+  color: rgb(123, 13, 13);
+  background-color: pink;
+  width: 350px;
+  
+  height: 100px;
+  text-align:center;
+border-top: rgb(234, 202, 21) 5px  solid;
+padding: 26px;
+ font-family:Georgia, 'Times New Roman', Times, serif;
+ font-size: 30px;
+  margin-left: 90px;
+  top:-6px;
+}
+.up{
+  color: green;
+  font-size: 30px;
+  padding: 30px;
+   /* font-family:Georgia, 'Times New Roman', Times, serif; */
+  background-color: pink;
+  top: -4px ;
+  width: 350px;
+  height: 100px;
+  text-align: center;
+  font-family:Georgia, 'Times New Roman', Times, serif;
+  margin-left: 50px;
+  border-top: rgb(234, 202, 21) 5px  solid;
+}
+.com{
+  color: rgb(123, 13, 13);
+  background-color: pink;
+  width: 350px;
+  padding: 26px;
+   font-family:Georgia, 'Times New Roman', Times, serif;
+  height: 100px;
+  text-align:center;
+border-top: rgb(234, 202, 21) 5px  solid;
+
+ font-size: 30px;
+  margin-left: 50px;
+  top:-6px;
+
+}
+
+.ro{ 
+  width: 350px;
+height: 250px;
+margin-left: 90px;
+
+margin-top:-20px;
+border-bottom: rgb(234, 202, 21) 5px solid;
+}
+ .ronal{
+width: 350px;
+height: 250px;
+margin-left: 50px;
+margin-top:-20px;
+border-bottom: rgb(234, 202, 21) 5px solid; 
+}
+.rona{
+   width: 350px;
+height: 250px;
+margin-left: 50px;
+margin-top:-20px;
+border-bottom: rgb(234, 202, 21) 5px solid;
+
+}
+.linee{
+  background-color: rgb(124, 10, 10);
+  height: 100px;
+width: 100%;
+}
+.lineee{
+  background-color: gold;
+  height: 3px;
+width: 100%;
+}
+.reddd{
+  background-color:rgb(224, 223, 223);
+  height: 450px;
+  width: 100%;
+}
+.photoli{
+  background-color: gold;
+  width: 3px;
+  height: 330px;
+  margin-left: 1005px;
+  margin-top: -370px;
+}
+            
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", sans-serif;
+        }
+
+        body {
+            height: 100vh;
+        }
+
+        /* MAIN CONTAINER */
+        .wrapper {
+            display: flex;
+            height: 100ph;
+
+            background:rgb(122, 17, 17);
+        
+
+        }
+
+        /* LEFT PANEL */
+        .left {
+            flex: 1;
+            padding: 70px 60px;
+            color: #fff;
+            
+
+
+
+        }
+
+        .left h2 {
+            font-size: 32px;
+            margin-bottom: 30px;
+            position: relative;
+        }
+
+        .left h2::after {
+            content: "";
+            width: 170px;
+            height: 3px;
+            background: #f4c542;
+            position: absolute;
+            left: 0;
+            bottom: -8px;
+        }
+
+        /* RIGHT PANEL */
+        .right {
+            flex: 1;
+            padding: 60px 80px;
+            background: linear-gradient(120deg, #f4b400, #ffd74f);
+           
+            clip-path: polygon(10% 0, 100% 0, 100% 100%, 0% 100%);
+         margin-bottom: 30px;
+        }
+
+        .right h2 {
+            font-size: 32px;
+            margin-bottom: 30px;
+            position: relative;
+            color: #222;
+        }
+
+        .right h2::after {
+            content: "";
+            width: 240px;
+            height: 3px;
+            background: #4e4a4a;
+            position: absolute;
+            left: 0;
+            bottom: -8px;
+        }
+
+        /* LINK ITEM */
+        .item {
+            display: flex;
+            align-items: flex-start;
+            margin: 30px 0;
+
+            padding-bottom: 15px;
+            border-bottom: 1px solid rgba(180, 175, 175, 0.4);
+        }
+
+        .right .item {
+            border-bottom: 1px solid rgba(0, 0, 0, 0.3);
+        }
+
+        .icon {
+            font-size: 30px;
+            margin-right: 15px;
+            color: #f4c542;
+        }
+
+        .right .icon {
+            color: #6b2c1a;
+        }
+
+        .text b {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .text span {
+            font-size: 14px;
+            opacity: .8;
+        }
+        .alu{
+            color: rgb(8, 8, 122);
+            font-size: 30px;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            margin-left: 340px;
+        }
+        .dis{
+            width: 100px;
+            height: 3px;
+            background-color: black;
+            margin-left: 430px;
+           
+        }
+        .pho{
+          margin-top: 58px;
+          width: 260px;
+          margin-left: 90px;
+        }
+        .phot{
+          width: 260px;
+          margin-left: 40px;
+        }
+        .photo{
+          width: 260px;
+          margin-left: 40px;
+        }
+        .sport{
+          color: rgb(141, 21, 21);
+          font-size: 40px;
+          margin-left:1040px ;
+          margin-top: -310px;
+          font-weight: 900;
+          font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+        .sports{
+          font-size: 40px ;
+          color: rgb(197, 169, 12);
+          font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+          margin-top: -45px;
+          font-weight: 900;
+          margin-left: 1165px;
+        }
+.yeare{
+  font-weight: 1000;
+  font-size: 30px;
+  margin-left: 1050px;
+}
+.circle{
+  height: 140px;
+  width: 150px;
+  margin-left: 1060px;
+}
+.finger{
+color: rgb(141, 8, 8);
+font-size: 20px;
+margin-left: 1060px ;
+
+}
+.aswin{
+  background-color: rgb(143, 19, 19);
+  height: 40px;
+  width: 100%;
+  margin-top: 50px;
+}
+.aswini{
+  background-color: gold;
+  height: 4px;
+  width: 100%;
+}
+.back{
+  background-color: rgb(124, 13, 13);
+  height: 810px;
+  width: 100%;
+}
+.clglo{
+  margin-top: -680px;
+  font-size: 16px;
+  margin-left: 100px;
+}
+.clglogo{
+  margin-top: -200px;
+width: 130px;
+height: 130px;
+  margin-left: 15px;
+}
+.xaviers{
+  margin-left:-650px;
+text-align: center;
+/* font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; */
+margin-top: -88px;
+font-family:Georgia, 'Times New Roman', Times, serif;
+color: white;
+
+}
+.cont{
+  color: white;
+  font-size: 20px;
+  font-weight: 900;
+  margin-left: 120px;
+  margin-top: -25px;
+}
+.gold{
+  background-color: gold;
+  height: 3px;
+  width: 90px;
+  margin-left: 132px;
+  margin-top: -37px;
+}
+.alltag{
+  color: rgb(218, 215, 215);
+  margin-top: 30px;
+  margin-left: 132px;
+  gap: 90px;
+line-height: 35px;  
+font-weight: 600;
+}
+.webs{
+    color: white;
+  font-size: 20px;
+  font-weight: 700;
+  margin-top: -480px;
+  margin-left: 580px;
+
+}
+.golds{
+    background-color: gold;
+  height: 3px;
+  width: 62px;
+  margin-left: 581px;
+  margin-top: 9px;
+  
+}
+.team{
+  color: gold;
+  font-weight: 600;
+  margin-left: 570px;
+  padding: 10px;
+  margin-top: 60px;
+}
+.teams{
+  background-color: gold;
+  height: 1px;
+  width: 182px;
+  margin-left: 580px;
+  margin-top: -70px;
+
+}
+.direct{
+  color: rgb(226, 216, 216);
+  margin-left:580px ;
+  font-weight: 600;
+  font-size: 14px;
+}
+.godwin{
+  columns: gold;
+  color: gold;
+  font-weight: 600;
+  margin-left: 570px;
+  padding: 10px;
+  margin-top: 15px;
+}
+.coor{
+  color: rgb(226, 216, 216);
+  margin-left:580px ;
+  font-weight: 600;
+  font-size: 16px;
+
+}
+.leolin{
+  
+  color: gold;
+  font-weight: 600;
+  margin-left: 570px;
+  padding: 10px;
+  margin-top: -2px;
+}
+.mem{
+  color: aqua;
+  font-weight: 600;
+  margin-left: 580px;
+}
+.nathan{
+  font-weight: 600;
+  margin-left: 565px;
+  margin-top: 17px;
+  color: wheat;
+}
+.phon{
+  color: white;
+  font-weight: 900;
+  font-size: 20px;
+  margin-left: 582px;
+}
+.support{
+  color: white; 
+  margin-left: 580px;
+  margin-top: 10px;
+  font-weight: 500;
+}
+.admin{
+  color: gold;
+}
+.phones{
+  color: white;
+  font-weight: 900;
+  font-size: 20px;
+  margin-left: 582px; 
+}
+.cell{
+  color: white;
+  font-weight: 500;
+  margin-left: 565px;
+  margin-top: 10px;
+}
+.supporter{
+  color: gold;
+}
+.bala{
+  color: gold;
+}
+.thangam{
+  color: white;
+  font-size: 23px;
+  font-weight: 700;
+  margin-top: -600px;
+  margin-left: 870px;
+}
+.than{
+  background-color: gold;
+  height: 3px;
+  width: 100px;
+  margin-left: 3px;
+  margin-top: 6px;
+}
+ .college{
+  color: rgb(233, 227, 227);
+  margin-left: 854px;
+  margin-top: 30px;
+  line-height: 25px;
+  font-weight: 600;
+ }
+ .infoser{
+ color: white;
+  font-size: 23px;
+  font-weight: 700;
+  margin-top: -294px;
+  margin-left: 1090px;
+
+ }
+ .infos{
+background-color: gold; 
+height: 3px;
+width: 100px;
+margin-top: 6px;
+margin-left: 4px;
+}
+.subbiah{
+  background-color: gold;
+  width: 100%;
+  height: 4px;
+  margin-top: 590px;
+}
+.rights{
+  background-color: rgb(58, 4, 4);
+  height: 60px;
+  padding: 16px;
+  color: rgb(233, 231, 228);
+}
+.shri{
+  background-color: gold;
+  height: 5px;
+  width: 100%;
+}
+ 

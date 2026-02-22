@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>St. Xavier's College</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI, sans-serif;
+}
+
+/* TOP BAR */
+.laksh{
+    background:brown;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 20px;
+    flex-wrap:wrap;
+}
+
+.laksh p{
+    font-size:14px;
+}
+
+.laksh ul{
+    list-style:none;
+    display:flex;
+    gap:15px;
+}
+
+.laksh li{
+    cursor:pointer;
+    font-size:14px;
+}
+
+.laksh li:hover{
+    color:gold;
+}
+
+.bars{
+    display:none;
+    font-size:22px;
+    cursor:pointer;
+}
+
+/* GOLD LINE */
+.laks{
+    height:4px;
+    background:gold;
+}
+
+/* HEADER SECTION */
+.vel{
+    background:#870808;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:20px;
+    flex-wrap:wrap;
+}
+
+.vel img{
+    width:120px;
+}
+
+.muthu{
+    flex:1;
+    text-align:center;
+}
+
+.muthu h1{
+    font-size:24px;
+}
+
+.muthu h2{
+    font-size:16px;
+    font-weight:400;
+}
+
+.lakk{
+    background:gold;
+    color:#530000;
+    padding:8px 12px;
+    border-radius:4px;
+    font-size:14px;
+}
+
+.je{
+    background:white;
+    color:#530000;
+    padding:8px 12px;
+    border-radius:4px;
+    font-size:14px;
+}
+
+/* DATE BAR */
+.date-bar{
+    width:100%;
+    margin-top:15px;
+    display:flex;
+    justify-content:center;
+}
+
+.date-box{
+    background:#9b9b00;
+    padding:8px 16px;
+    border-radius:8px;
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+    font-size:14px;
+}
+
+.time{
+    color:#00ff66;
+    font-weight:bold;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+
+    .laksh ul{
+        display:none;
+    }
+
+    .bars{
+        display:block;
+        color:white;
+    }
+
+    .vel{
+        flex-direction:column;
+        text-align:center;
+        gap:15px;
+    }
+
+    .muthu{
+        order:2;
+    }
+
+    .lakk, .je{
+        width:100%;
+        text-align:center;
+    }
+
+    .date-box{
+        flex-direction:column;
+        text-align:center;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="laksh">
+    <p>St. Xavier's College Palayamkottai, Tirunelveli</p>
+
+    <ul>
+        <li><i class="fa-solid fa-building-columns"></i> SXC Press</li>
+        <li>RIT</li>
+        <li>NIRF</li>
+        <li>NAAC</li>
+        <li>ERP Portal</li>
+    </ul>
+
+    <div class="bars">
+        <i class="fa-solid fa-bars"></i>
+    </div>
+</div>
+
+<div class="laks"></div>
+
+<!-- HEADER -->
+<div class="vel">
+    <img src="clg logo.png" alt="College Logo">
+
+    <div class="muthu">
+        <h1>St. Xavier's College</h1>
+        <h2>(Autonomous) - Palayamkottai</h2>
+    </div>
+
+    <div class="lakk">
+        <i class="fa-solid fa-calendar"></i> Date of Remember
+    </div>
+
+    <div class="je">
+        <i class="fa-solid fa-business-time"></i> SXC Live
+    </div>
+
+    <div class="date-bar">
+        <div class="date-box">
+            <span id="dayDate"></span>
+            <span class="time" id="clock"></span>
+        </div>
+    </div>
+</div>
+
+<script>
+function updateClock(){
+    const now = new Date();
+
+    document.getElementById("clock").innerText =
+        now.toLocaleTimeString();
+
+    document.getElementById("dayDate").innerText =
+        now.toLocaleDateString("en-GB",{
+            weekday:"long",
+            day:"2-digit",
+            month:"long",
+            year:"numeric"
+        });
+}
+setInterval(updateClock,1000);
+updateClock();
+</script>
+
+</body>
+</html>
